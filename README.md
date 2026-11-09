@@ -45,6 +45,7 @@
    * [Context menu background and border](#context-menu-background-and-border)
    * [Context menu icon row](#context-menu-icon-row)
    * [Other menus](#other-menus)
+   * [Translucent context menus](#translucent-context-menus)
    * [Tooltips](#tooltips)
 * [Visual states](#visual-states)
 * [Transforms](#transforms)
@@ -648,9 +649,11 @@ When changing the corner radius, also target `Grid#OuterOverflowContentRootV2`
 with the same `CornerRadius`.
 
 > [!NOTE]
-> Windows doesn't support translucent effects for these menus, so use an opaque
-> color. The [WindowGlass](Themes/WindowGlass/README.md) theme uses a nearly
-> opaque `AcrylicBrush` for a similar look.
+> A background brush can't blur what's behind these menus, since each menu is
+> drawn in its own window. To make the right-click menu translucent, see
+> [Translucent context menus](#translucent-context-menus). For the "See more"
+> menu, use an opaque color. The [WindowGlass](Themes/WindowGlass/README.md)
+> theme uses a nearly opaque `AcrylicBrush` for a similar look.
 
 ### Context menu icon row
 
@@ -683,6 +686,39 @@ BorderBrush=#00FFFF
 BorderThickness=1
 CornerRadius=8
 ```
+
+### Translucent context menus
+
+The right-click menu is drawn on a blurred system backdrop, which is nearly
+opaque by default. Setting `WindhawkBlur` as the menu's `SystemBackdrop`
+replaces it with a `WindhawkBlur` effect of what's behind the menu.
+
+Target:
+```
+Microsoft.UI.Xaml.Controls.Primitives.CommandBarFlyoutCommandBar
+```
+Style:
+```
+SystemBackdrop:=<WindhawkBlur BlurAmount="30" TintColor="#202020" TintOpacity="0.3"/>
+```
+
+For submenus, such as "View" and "Sort by", use the same style with the
+`MenuFlyoutPresenter` target.
+
+By default, what's behind the menu is already heavily blurred by the system,
+and `BlurAmount` adds to that blur. For a lighter, glass-like blur, add
+`BackgroundSource="ScreenBackdrop"`, which blurs what's on screen behind the
+menu only by `BlurAmount`:
+```
+SystemBackdrop:=<WindhawkBlur BackgroundSource="ScreenBackdrop" BlurAmount="5" TintColor="#202020" TintOpacity="0.3"/>
+```
+
+As a `SystemBackdrop`, `WindhawkBlur` supports the same properties as
+[WindhawkBlur effect as color](#windhawkblur-effect-as-color), except for
+`NoiseOpacity` and `NoiseDensity`.
+
+A background set with the targets above is drawn on top of the backdrop, so keep
+it transparent or semi-transparent.
 
 ### Tooltips
 
@@ -892,6 +928,8 @@ An alternative to Acrylic is the mod's own blur implementation called `WindhawkB
 - `NoiseOpacity`: Adds a procedural noise texture overlay. Controls how visible the noise is (0.0 to 1.0).
 - `NoiseDensity`: Controls the granularity of the noise texture (defaults to 1.0).
 - `FallbackColor`: Color used in place of the blur effect when battery saver is on or when transparency effects are disabled in the system settings. Accepts a hex color or a `ThemeResource`. If omitted, the blur effect is used regardless of those settings.
+
+`WindhawkBlur` can also be set as the `SystemBackdrop` of a menu, without noise. See [Translucent context menus](#translucent-context-menus).
 
 #### Hex color
 

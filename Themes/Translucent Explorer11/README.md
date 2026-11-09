@@ -57,6 +57,12 @@ controlStyles:
   - target: ToolTip
     styles:
       - Background:=<AcrylicBrush TintColor="#121212" Opacity="0.3"/>
+  - target: Microsoft.UI.Xaml.Controls.Primitives.CommandBarFlyoutCommandBar
+    styles:
+      - SystemBackdrop:=<WindhawkBlur BlurAmount="30" TintColor="{ThemeResource SystemChromeMediumLowColor}" TintOpacity="0.3"/>
+  - target: MenuFlyoutPresenter
+    styles:
+      - SystemBackdrop:=<WindhawkBlur BlurAmount="30" TintColor="{ThemeResource SystemChromeMediumLowColor}" TintOpacity="0.3"/>
   - target: Grid#DetailsViewControlRootGrid
     styles:
       - Background=Transparent

@@ -137,6 +137,7 @@ File Explorer Styler mod. The following themes are available:
 | [ZEUSosX_044](Themes/ZEUSosX_044/README.md) | [![ZEUSosX_044](Themes/ZEUSosX_044/screenshot-small.png)](Themes/ZEUSosX_044/screenshot.png)
 | [Compact Explorer11](Themes/Compact%20Explorer11/README.md) | [![Compact Explorer11](Themes/Compact%20Explorer11/screenshot-small.png)](Themes/Compact%20Explorer11/screenshot.png)
 | [Float](Themes/Float/README.md) | [![Float](Themes/Float/screenshot-small.png)](Themes/Float/screenshot.png)
+| [iULayAcrylic](Themes/iULayAcrylic/README.md) | [![iULayAcrylic](Themes/iULayAcrylic/screenshot-small.png)](Themes/iULayAcrylic/screenshot.png)
 
 ## Explorer frame container height
 

@@ -122,13 +122,14 @@ controlStyles:
       - 'Background@OverflowSubMenuOpened=#73E23B4E'
       - 'Background@Pressed=#A6B01E36'
       - 'Background@OverflowPressed=#A6B01E36'
-  - target: 'AppBarToggleButton > Grid#Root@CommonStates > Border#AppBarButtonInnerBorder'
+  - target: 'AppBarToggleButton > Grid#Root@CommonStates > Border#AppBarToggleButtonInnerBorder'
     styles:
       - 'Background@PointerOver=#73E23B4E'
       - 'Background@OverflowPointerOver=#73E23B4E'
-      - 'Background@OverflowSubMenuOpened=#73E23B4E'
+      - 'Background@OverflowCheckedPointerOver=#73E23B4E'
       - 'Background@Pressed=#A6B01E36'
       - 'Background@OverflowPressed=#A6B01E36'
+      - 'Background@OverflowCheckedPressed=#A6B01E36'
   - target: 'MenuFlyoutItem > Grid#LayoutRoot@CommonStates, RadioMenuFlyoutItem > Grid#LayoutRoot@CommonStates, ToggleMenuFlyoutItem > Grid#LayoutRoot@CommonStates'
     styles:
       - 'Background@PointerOver=#73E23B4E'

@@ -122,6 +122,10 @@ controlStyles:
       - 'Background@OverflowSubMenuOpened=#73E23B4E'
       - 'Background@Pressed=#A6B01E36'
       - 'Background@OverflowPressed=#A6B01E36'
+  - target: 'CommandBar#FileExplorerCommandBar > Grid#LayoutRoot > Grid#ContentRoot > Button#MoreButton > Grid@CommonStates > ContentPresenter#ContentPresenter'
+    styles:
+      - 'Background@PointerOver=#73E23B4E'
+      - 'Background@Pressed=#A6B01E36'
   - target: 'AppBarToggleButton > Grid#Root@CommonStates > Border#AppBarToggleButtonInnerBorder'
     styles:
       - 'Background@PointerOver=#73E23B4E'

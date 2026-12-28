@@ -13,6 +13,7 @@ A glass File Explorer with a snowy command bar, and a right-click menu with a ri
 - Designed for dark mode, and tested on Windows 11 build 26300 at 125% scaling.
 - Highlights that follow the Windows accent color look best with a red accent such as `#B01E36`.
 - For the green glass in the screenshots, also install the [Translucent Windows](https://windhawk.net/mods/translucent-windows) mod with **Background effects** set to **Blur (AccentBlurBehind)** and the color blend set to `B00A3226`, and set the styler's **Translucent background effect** setting to **Windows default**. Without it, the theme uses the styler's **Acrylic** effect, which has no green tint.
+- In light mode, the menus and tooltips keep their dark colors, but some of the menu icons are hard to see, since Windows draws them for a light background. The rest of the window follows the Windows mode.
 - The folder icons and the gold icon details are not part of the theme.
 - Matching themes: [Taskbar](https://github.com/ramensoftware/windows-11-taskbar-styling-guide/blob/main/Themes/ChristmasEve/README.md), [Start Menu](https://github.com/ramensoftware/windows-11-start-menu-styling-guide/blob/main/Themes/ChristmasEve/README.md), [Notification Center](https://github.com/ramensoftware/windows-11-notification-center-styling-guide/blob/main/Themes/ChristmasEve/README.md).
 
@@ -79,12 +80,14 @@ controlStyles:
     styles:
       - 'Background=$MenuOpaque'
       - 'BorderBrush=#99F6CF73'
+      - 'RequestedTheme=Dark'
   - target: 'Microsoft.UI.Xaml.Controls.Primitives.CommandBarFlyoutCommandBar > Grid#LayoutRoot > Grid#OuterContentRoot > Grid#ContentRoot > Grid#PrimaryItemsRoot'
     styles:
       - 'Background:=$Menu'
       - 'BorderBrush:=$Ribbon'
       - 'BorderThickness=1.5'
       - 'CornerRadius=12'
+      - 'RequestedTheme=Dark'
   - target: 'Microsoft.UI.Xaml.Controls.Primitives.CommandBarFlyoutCommandBar > Grid#LayoutRoot@ExpansionStates > Grid#OuterContentRoot > Grid#ContentRoot > Microsoft.UI.Xaml.Controls.Primitives.Popup#OverflowPopup'
     styles:
       - 'VerticalOffset@ExpandedUp=-5'
@@ -98,6 +101,7 @@ controlStyles:
       - 'BorderBrush:=$Ribbon'
       - 'BorderThickness=1.5'
       - 'CornerRadius=12'
+      - 'RequestedTheme=Dark'
   - target: 'Grid#SecondaryItemsControlShadowWrapper > CommandBarOverflowPresenter#SecondaryItemsControl > Grid#LayoutRoot'
     styles:
       - 'Background=$MenuOpaque'
@@ -110,6 +114,7 @@ controlStyles:
       - 'BorderBrush:=$Ribbon'
       - 'BorderThickness=1.5'
       - 'CornerRadius=12'
+      - 'RequestedTheme=Dark'
   - target: 'AppBarButton > Grid#Root@CommonStates > Border#AppBarButtonInnerBorder'
     styles:
       - 'Background@PointerOver=#73E23B4E'

@@ -129,7 +129,7 @@ controlStyles:
       - 'Background@OverflowSubMenuOpened=#73E23B4E'
       - 'Background@Pressed=#A6B01E36'
       - 'Background@OverflowPressed=#A6B01E36'
-  - target: 'MenuFlyoutItem > Grid#LayoutRoot@CommonStates'
+  - target: 'MenuFlyoutItem > Grid#LayoutRoot@CommonStates, RadioMenuFlyoutItem > Grid#LayoutRoot@CommonStates, ToggleMenuFlyoutItem > Grid#LayoutRoot@CommonStates'
     styles:
       - 'Background@PointerOver=#73E23B4E'
       - 'Background@Pressed=#A6B01E36'
@@ -139,6 +139,9 @@ controlStyles:
       - 'Background@SubMenuOpened=#73E23B4E'
       - 'Background@Pressed=#A6B01E36'
   - target: 'AppBarSeparator > Grid#RootGrid > Rectangle#SeparatorRectangle'
+    styles:
+      - 'Fill=#66F6CF73'
+  - target: 'MenuFlyoutSeparator > Rectangle'
     styles:
       - 'Fill=#66F6CF73'
 ```

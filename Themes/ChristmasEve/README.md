@@ -12,7 +12,7 @@ A glass File Explorer with a snowy command bar, and a right-click menu with a ri
 
 - Designed for dark mode, and tested on Windows 11 build 26300 at 125% scaling.
 - Highlights that follow the Windows accent color look best with a red accent such as `#B01E36`.
-- For the green glass in the screenshots, also install the [Translucent Windows](https://windhawk.net/mods/translucent-windows) mod with **Background effects** set to **Blur (AccentBlurBehind)** and the color blend set to `B00A3226`, and set the styler's **Translucent background effect** setting to **Windows default**. Without it, the theme uses the styler's own blur, which is neutral gray.
+- For the green glass in the screenshots, also install the [Translucent Windows](https://windhawk.net/mods/translucent-windows) mod with **Background effects** set to **Blur (AccentBlurBehind)** and the color blend set to `B00A3226`, and set the styler's **Translucent background effect** setting to **Windows default**. Without it, the theme uses the styler's **Acrylic** effect, which has no green tint.
 - The folder icons and the gold icon details are not part of the theme.
 - Matching themes: [Taskbar](https://github.com/ramensoftware/windows-11-taskbar-styling-guide/blob/main/Themes/ChristmasEve/README.md), [Start Menu](https://github.com/ramensoftware/windows-11-start-menu-styling-guide/blob/main/Themes/ChristmasEve/README.md), [Notification Center](https://github.com/ramensoftware/windows-11-notification-center-styling-guide/blob/main/Themes/ChristmasEve/README.md).
 
@@ -37,7 +37,7 @@ The theme styles can also be imported manually. To do that, follow these steps:
 <summary>Content to import (click to expand)</summary>
 
 ```yaml
-backgroundTranslucentEffect: acrylicblur
+backgroundTranslucentEffect: acrylic
 styleConstants:
   - 'Bar=<LinearGradientBrush StartPoint="0,0" EndPoint="1,0"><GradientStop Offset="0" Color="#8C14593F"/><GradientStop Offset="0.6" Color="#8C0B3528"/><GradientStop Offset="1" Color="#8C0A2A3A"/></LinearGradientBrush>'
   - 'Bar2=<ImageBrush Stretch="UniformToFill" AlignmentX="Right" AlignmentY="Center" ImageSource="https://raw.githubusercontent.com/ramensoftware/windows-11-file-explorer-styling-guide/refs/heads/main/Themes/ChristmasEve/Assets/explorer-bar.png"/>'

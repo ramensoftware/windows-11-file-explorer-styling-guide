@@ -43,6 +43,7 @@ styleConstants:
   - 'Bar2=<ImageBrush Stretch="UniformToFill" AlignmentX="Right" AlignmentY="Center" ImageSource="https://raw.githubusercontent.com/ramensoftware/windows-11-file-explorer-styling-guide/refs/heads/main/Themes/ChristmasEve/Assets/explorer-bar.png"/>'
   - 'Ribbon=<LinearGradientBrush StartPoint="0,0" EndPoint="1,0"><GradientStop Offset="0" Color="#FFE23B4E"/><GradientStop Offset="0.5" Color="#FFF6CF73"/><GradientStop Offset="1" Color="#FF2FA567"/></LinearGradientBrush>'
   - 'Menu=<WindhawkBlur BlurAmount="22" TintColor="#0A3026" TintOpacity="0.76"/>'
+  - 'MenuOpaque=#0A3026'
   - 'MenuArt=<ImageBrush Stretch="None" AlignmentX="Right" AlignmentY="Bottom" ImageSource="https://raw.githubusercontent.com/ramensoftware/windows-11-file-explorer-styling-guide/refs/heads/main/Themes/ChristmasEve/Assets/menu-art.png"/>'
 controlStyles:
   - target: 'Grid#NavigationBarControlGrid'
@@ -76,7 +77,7 @@ controlStyles:
       - 'Background=Transparent'
   - target: 'ToolTip'
     styles:
-      - 'Background:=$Menu'
+      - 'Background=$MenuOpaque'
       - 'BorderBrush=#99F6CF73'
   - target: 'Microsoft.UI.Xaml.Controls.Primitives.CommandBarFlyoutCommandBar > Grid#LayoutRoot > Grid#OuterContentRoot > Grid#ContentRoot > Grid#PrimaryItemsRoot'
     styles:
@@ -97,6 +98,9 @@ controlStyles:
       - 'BorderBrush:=$Ribbon'
       - 'BorderThickness=1.5'
       - 'CornerRadius=12'
+  - target: 'Grid#SecondaryItemsControlShadowWrapper > CommandBarOverflowPresenter#SecondaryItemsControl > Grid#LayoutRoot'
+    styles:
+      - 'Background=$MenuOpaque'
   - target: 'CommandBarOverflowPresenter#SecondaryItemsControl > Grid#LayoutRoot > ScrollViewer'
     styles:
       - 'Background:=$MenuArt'

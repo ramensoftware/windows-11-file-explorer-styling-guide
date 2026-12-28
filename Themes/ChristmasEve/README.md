@@ -12,7 +12,7 @@ A glass File Explorer with a snowy command bar, and a right-click menu with a ri
 
 - Designed for dark mode, and tested on Windows 11 build 26300 at 125% scaling.
 - Highlights that follow the Windows accent color look best with a red accent such as `#B01E36`.
-- For the green glass in the screenshots, also install the Translucent Windows mod with **Background effects** set to **Blur (AccentBlurBehind)** and the color blend set to `B00A3226`. Without it, the theme uses the styler's own blur, which is neutral gray.
+- For the green glass in the screenshots, also install the [Translucent Windows](https://windhawk.net/mods/translucent-windows) mod with **Background effects** set to **Blur (AccentBlurBehind)** and the color blend set to `B00A3226`, and set the styler's **Translucent background effect** setting to **Windows default**. Without it, the theme uses the styler's own blur, which is neutral gray.
 - The folder icons and the gold icon details are not part of the theme.
 - Matching themes: [Taskbar](https://github.com/ramensoftware/windows-11-taskbar-styling-guide/blob/main/Themes/ChristmasEve/README.md), [Start Menu](https://github.com/ramensoftware/windows-11-start-menu-styling-guide/blob/main/Themes/ChristmasEve/README.md), [Notification Center](https://github.com/ramensoftware/windows-11-notification-center-styling-guide/blob/main/Themes/ChristmasEve/README.md).
 
